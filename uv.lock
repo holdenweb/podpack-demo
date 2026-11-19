@@ -513,6 +513,18 @@ wheels = [
 ]
 
 [[package]]
+name = "markdown-it-py"
+version = "4.3.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "mdurl" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/16/fc/cee2c45553c9a9bf77d8b0c391560c556d7ed756b1f0bb35eb5d48db09ea/markdown_it_py-4.3.0.tar.gz", hash = "sha256:91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa", size = 242701, upload-time = "2026-11-10T16:18:30.467Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl", hash = "sha256:7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa", size = 96951, upload-time = "2026-11-10T16:18:28.975Z" },
+]
+
+[[package]]
 name = "markupsafe"
 version = "3.0.4"
 source = { registry = "https://pypi.org/simple" }
@@ -626,6 +638,15 @@ wheels = [
 ]
 
 [[package]]
+name = "mdurl"
+version = "0.1.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/d6/54/cfe61301667036ec958cb99bd3efefba235e65cdeb9c84d24a8293ba1d90/mdurl-0.1.2.tar.gz", hash = "sha256:bb413d29f5eea38f31dd4754dd7377d4465116fb207585f97bf925588687c1ba", size = 8729, upload-time = "2022-08-14T12:40:10.846Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl", hash = "sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8", size = 9979, upload-time = "2022-08-14T12:40:09.779Z" },
+]
+
+[[package]]
 name = "mypy"
 version = "2.4.1"
 source = { registry = "https://pypi.org/simple" }
@@ -717,6 +738,7 @@ version = "0.3.0"
 source = { editable = "." }
 dependencies = [
     { name = "podpack" },
+    { name = "podpack-lablog" },
     { name = "podpack-notes" },
 ]
 
@@ -728,11 +750,28 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "podpack", git = "https://github.com/holdenweb/podpack.git?rev=r0.10.1" },
+    { name = "podpack-lablog", specifier = ">=0.1.0" },
     { name = "podpack-notes", specifier = ">=0.1.4" },
 ]
 
 [package.metadata.requires-dev]
 dev = [{ name = "mypy", specifier = ">=2.4.1" }]
+
+[[package]]
+name = "podpack-lablog"
+version = "0.1.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "flask" },
+    { name = "flask-wtf" },
+    { name = "markdown-it-py" },
+    { name = "sqlalchemy" },
+    { name = "wtforms" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/34/a0/723eacc5b34c4f91c889b4370baad6d04a6f40740e22fd94fb0f0387662c/podpack_lablog-0.1.0.tar.gz", hash = "sha256:899f561db02077f89a18092363a8c55d69153cb660d0747d5a03762d3c998c63", size = 20177, upload-time = "2026-11-19T18:20:22.765Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/6d/d5/ee1e6d99a77e8885110c20ad840ec4d12d2f030dc7de1fc72213b2c7fd73/podpack_lablog-0.1.0-py3-none-any.whl", hash = "sha256:e7c03b4182117b90db9ad921516c68ca924a778f3f751438ed491070fa40fe91", size = 24292, upload-time = "2026-11-19T18:20:21.85Z" },
+]
 
 [[package]]
 name = "podpack-notes"

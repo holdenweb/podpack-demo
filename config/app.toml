@@ -5,10 +5,10 @@ name = "podpack demo"
 environment = "local"
 base_url = "http://localhost:8459"
 
-# The app this site installs, by *import* name. It comes from its own
-# repository, declared in pyproject.toml -- which is the whole point of this
-# site existing.
-apps = ["podpack_notes"]
+# The apps this site installs, by *import* name. Each comes from outside
+# podpack, declared in pyproject.toml -- which is the whole point of this site
+# existing.
+apps = ["podpack_notes", "podpack_lablog"]
 
 [database]
 pool_size = 5
@@ -19,3 +19,8 @@ echo = false
 # Keyed by the app's own name -- its blueprint's -- not the import name above.
 [apps.notes]
 page_size = 10
+
+# How lablog shows times; it stores UTC. An unknown zone stops the site
+# booting rather than breaking the first page that shows a time.
+[apps.lablog]
+timezone = "Europe/London"

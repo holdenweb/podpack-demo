@@ -21,6 +21,7 @@ classifiers = [
 ]
 dependencies = [
     "podpack>=0.10.1",
+    "podpack-lablog>=0.1.0",
     "podpack-notes>=0.1.4",
 ]
 
